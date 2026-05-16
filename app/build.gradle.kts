@@ -12,7 +12,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.karunadavanya"
+g        applicationId = "com.karunadavanya"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
